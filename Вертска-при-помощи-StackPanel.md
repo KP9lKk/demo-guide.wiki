@@ -1,5 +1,4 @@
 # Справка по Avalonia для начинающих: StackPanel, TextBlock, TextBox, Button
----
 
 ## 1. StackPanel — контейнер для расположения элементов
 
